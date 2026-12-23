@@ -1,5 +1,5 @@
-const CACHE='poker-iq-v3';
-const ASSETS=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./logo.webp','./brandmark.webp'];
+const CACHE='poker-iq-v4';
+const ASSETS=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./logo.webp','./brandmark.webp','./practice.js','./practice.css'];
 const BRAND=new Set(['logo.webp','brandmark.webp','icon-192.png','icon-512.png','apple-touch-icon.png']);
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS))));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('poker-iq-')&&k!==CACHE).map(k=>caches.delete(k))))));

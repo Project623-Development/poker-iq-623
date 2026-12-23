@@ -1,4 +1,4 @@
-# POKER IQ 623 — v0.3
+# POKER IQ 623 — v0.4
 Learn It. Remember It. Play It.
 
 A mobile-first, no-login educational poker tutor. It contains 13 game summaries and visual examples, 10 standard high hand rankings, recall flashcards, randomized quizzes and device-local progress tracking. No cash, gambling, payments, backend, or user accounts.
@@ -19,3 +19,6 @@ The generated logo and matching app icons are integrated. To deploy in GitHub Pa
 
 ## Lightweight branding
 Smaller logo and mark images, compressed install icons, reserved image dimensions, priority loading, and cache-first repeat loads for branding.
+
+## Practice Table
+Play simplified heads-up rounds against a computer. Includes all 13 learning variants, with mixed-game rotations. Simulated chips have no value, and betting is intentionally simplified (fixed practice bets, one opponent response per street, no bankroll, no tournament or exact blind/position rules).
